@@ -17,7 +17,7 @@ const Home = () => {
         <div className='absolute top-0 mx-auto pt-3 w-full' >
         <UpperText/>
         </div>
-        <div className='absolute w-1/5 right-0 top-[26vw]' > 
+        <div className='absolute w-1/5 right-0 top-[40vw]' > 
           <Paragrapht/>
         </div>
         <div className='absolute w-full bottom-0 ' >
