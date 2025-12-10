@@ -27,6 +27,7 @@ import nine from './nine.jpg'
 import tenth from './tenth.jpg'
 import eleven from './eleven.jpg'
 import twelth from './twelth.jpg'
+import newpic from "./newpic.jpg"
 
 
 export const assets = {
@@ -58,5 +59,6 @@ export const assets = {
     nine,
     tenth,
     eleven,
-    twelth
+    twelth,
+    newpic
 }

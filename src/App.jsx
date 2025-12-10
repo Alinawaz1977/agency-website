@@ -7,6 +7,8 @@ import { useEffect } from 'react'
 import Lenis from 'lenis'
 import Agence from './pages/Agence'
 import SecondComponent from './components/SecondComponent'
+import ThirdComponents from './components/ThirdComponents'
+import FourthComponent from './components/FourthComponent'
 
 
 
@@ -33,6 +35,9 @@ const App = () => {
         <Route path='/projets' element={<Projets />} />
         <Route path='/agence' element={<Agence />} />
         <Route path='/second' element={<SecondComponent />} />
+        <Route path='/third' element={<ThirdComponents />} />
+        <Route path='/four' element={<FourthComponent />} />
+
       </Routes>
     </div>
   )

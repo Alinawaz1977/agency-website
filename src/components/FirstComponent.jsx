@@ -55,31 +55,31 @@ const FirstComponent = () => {
                 }
             }
         })
-        gsap.from(".desHeading",{
-            y:-100,
-            opacity:0,
-            stagger:0.1,
-            scrollTrigger:{
-                trigger:".desHeading",
-                start:"top 95%",
+        gsap.from(".desHeading", {
+            y: -100,
+            opacity: 0,
+            stagger: 0.1,
+            scrollTrigger: {
+                trigger: ".desHeading",
+                start: "top 85%",
             }
         })
-        gsap.from(".des",{
-            y:-100,
-            opacity:0,
-            stagger:0.1,
-            scrollTrigger:{
-                trigger:".des",
-                start:"top 95%",
+        gsap.from(".des", {
+            y: -100,
+            opacity: 0,
+            stagger: 0.1,
+            scrollTrigger: {
+                trigger: ".des",
+                start: "top 85%",
             }
         })
     })
     return (
 
-        <div className='relative font-[font2] pt-[27vw] h-screen w-full ' >
+        <div className='relative  font-[font2] pt-[27vw] h-screen w-full ' >
             <p className='text-[20vw] z-20 relative uppercase font-[font2] text-center leading-[18vw]' >Soixan7e
                 Douze</p>
-            <img ref={imageRef} className='w-[15vw] left-[29.5%] absolute top-[17vw]  rounded-2xl  h-[20vw]' src="" alt="" />
+            <img ref={imageRef} className='w-[15vw] left-[29.5%] absolute top:[5vw] md:top-[17vw]  rounded-2xl  h-[20vw]' src="" alt="" />
             <p className='w-1/2 font-[font2] ml-[40%] relative z-30 leading-[3.5vw] font-bold text-[4vw]' >
                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Notre curiosité nourrit notre créativité. On reste humbles et on dit non aux gros egos, même le vôtre. Une marque est vivante. Elle a des valeurs, une personnalité, une histoire. Si on oublie ça, on peut faire de bons chiffres à court terme, mais on la tue à long terme. C’est pour ça qu’on s’engage à donner de la perspective, pour bâtir des marques influentes.</p>
             <div className='flex mt-50  gap-60 ml-50' >

@@ -11,9 +11,9 @@ createRoot(document.getElementById('root')).render(
   // <StrictMode>
   <BrowserRouter>
     <AppContextProvider>
-      <TestingPage>
+      {/* <TestingPage> */}
         <App />
-      </TestingPage>
+      {/* </TestingPage> */}
     </AppContextProvider>
   </BrowserRouter>
   // {/* </StrictMode>, */}
